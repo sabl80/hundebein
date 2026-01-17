@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hundevenn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="startScreen" class="screen">
+    <h1>🐾 Hundevenn 🐾</h1>
+    <p>Skriv inn navnet ditt for å starte:</p>
+    <input type="text" id="playerName" placeholder="Navn">
+    <button id="startBtn">Start</button>
+  </div>
+
+  <div id="gameScreen" class="screen hidden">
+    <h2 id="levelText">Klarer du å samle 5 bein til din bestevenn?</h2>
+    <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+    <!-- Mobilkontroller -->
+    <div id="controls">
+      <div class="row">
+        <button class="control-btn" data-dir="ArrowUp">▲</button>
+      </div>
+      <div class="row">
+        <button class="control-btn" data-dir="ArrowLeft">◀</button>
+        <button class="control-btn" data-dir="ArrowDown">▼</button>
+        <button class="control-btn" data-dir="ArrowRight">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="winScreen" class="screen hidden">
+    <h1>🐶 Gratulerer!</h1>
+    <p id="winMessage">Du samlet alle beina til din bestevenn!</p>
+    <button id="nextLevelBtn">Neste level</button>
+    <button id="restartBtn">Start på nytt</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
